@@ -1,6 +1,9 @@
 # Classified Ads REST API
 
 A REST API backend for a marketplace where users can publish, browse, search and save classified advertisements. Built with Node.js, Express and MongoDB.
+## Live Deployed API
+- **Base URL:** https://classified-ads-api.vercel.app
+- **API Docs / Root:** https://classified-ads-api.vercel.app/api
 
 ## Features
 - Register/login with bcrypt password hashing and JWT authentication
