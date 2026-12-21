@@ -1,0 +1,1 @@
+const r=require('express').Router();r.use('/auth',require('./auth'));r.use('/users',require('./users'));r.use('/categories',require('./categories'));r.use('/ads',require('./ads'));r.use('/favorites',require('./favorites'));module.exports=r;

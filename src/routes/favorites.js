@@ -1,0 +1,1 @@
+const r=require('express').Router(),c=require('../controllers/favorite'),{protect}=require('../middleware/auth');r.use(protect);r.get('/',c.list);r.post('/:adId',c.add);r.delete('/:adId',c.remove);module.exports=r;

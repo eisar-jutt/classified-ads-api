@@ -1,0 +1,1 @@
+const {body}=require('express-validator');exports.register=[body('name').isString().trim().notEmpty(),body('email').isEmail().normalizeEmail(),body('password').isLength({min:6})];exports.login=[body('email').isEmail().normalizeEmail(),body('password').notEmpty()];
